@@ -1,0 +1,22 @@
+name: KityPlugin
+version: '${project.version}'
+main: pl.skypvp.kity.KityPlugin
+api-version: '1.21'
+softdepend: [LuckPerms]
+description: Kity (zestawy) z uprawnieniami - działa z LuckPerms.
+commands:
+  kit:
+    description: Menu zestawów lub odebranie zestawu
+    usage: /kit [nazwa]
+    aliases: [kity, zestaw]
+  akit:
+    description: Administracja kitami
+    usage: /akit help
+    aliases: [adminkit]
+permissions:
+  kity.admin:
+    description: Zarządzanie kitami (/akit) i dostęp do wszystkich zestawów
+    default: op
+  kity.bypass:
+    description: Ignorowanie cooldownów kitów
+    default: op
